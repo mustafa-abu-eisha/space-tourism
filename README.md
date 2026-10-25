@@ -36,7 +36,7 @@ Users should be able to:
 
 ### Links
 
-- [Solution URL Here](https://github.com/AbuEisha/space-tourism-multi-page-website-challenge)
+- [Solution URL Here](https://github.com/mustafa-abu-eisha/space-tourism-multi-page-website-challenge)
 - [Live Site URL Here](https://space-tourism-multi-page-website.pages.dev/)
 
 ## My process
@@ -64,5 +64,5 @@ Through building this project, I strengthened my understanding of client-side dy
 
 ## Author
 
-- [GitHub Profile](https://github.com/AbuEisha)
-- [Frontend Mentor Profile](https://www.frontendmentor.io/profile/AbuEisha)
+- [GitHub Profile](https://github.com/mustafa-abu-eisha)
+- [Frontend Mentor Profile](https://www.frontendmentor.io/profile/mustafa-abu-eisha)
