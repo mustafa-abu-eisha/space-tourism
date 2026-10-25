@@ -1,4 +1,5 @@
 import { Box, Button, Grid, Typography } from "@mui/material";
+import { Link as RouterLink } from "react-router";
 import PageTemplate from "../../components/PageTemplate";
 import CustomContainer from "../../components/CustomContainer";
 
@@ -13,16 +14,13 @@ export default function Home() {
       tablet={tabletBg}
       desktop={desktopBg}
       sx={{
-        height: "100vh",
-        display: "flex",
-        alignItems: "flex-end",
         paddingBlock: {
           xs: "7rem 1.5rem",
           sm: "0 8rem",
         },
       }}
     >
-      <CustomContainer sx={{ height: { xs: "100%", sm: "auto" } }}>
+      <CustomContainer sx={{ justifyContent: "flex-end" }}>
         <Grid
           container
           spacing={{ xs: "3rem", sm: "4.1875rem", md: "3rem" }}
@@ -91,6 +89,8 @@ export default function Home() {
             }}
           >
             <Button
+              component={RouterLink}
+              to="/destination"
               disableRipple
               sx={{
                 width: { xs: "9rem", sm: "17rem" },

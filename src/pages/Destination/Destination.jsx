@@ -35,7 +35,6 @@ export default function Destination() {
       tablet={tabletBg}
       desktop={desktopBg}
       sx={{
-        height: "100vh",
         paddingBlock: {
           xs: "7rem 1.5rem",
           sm: "8.5rem 2.5rem",
@@ -43,7 +42,7 @@ export default function Destination() {
         },
       }}
     >
-      <CustomContainer sx={{ height: "100%" }}>
+      <CustomContainer>
         <Stack
           sx={{
             flexDirection: "row",
@@ -92,11 +91,7 @@ export default function Destination() {
           container
           spacing="2rem"
           sx={{
-            height: {
-              xs: "calc(100% - 2.6875rem)",
-              sm: "calc(100% - 3rem)",
-              md: "calc(100% - 3.625rem)",
-            },
+            flexGrow: 1,
             flexDirection: { xs: "column", md: "row" },
             alignItems: "stretch",
           }}
@@ -117,7 +112,7 @@ export default function Destination() {
             <Box
               component="img"
               src={destImages[`${destination.image}`]}
-              alt={`${destination.name} Destination`}
+              alt=""
               sx={{
                 display: "block",
                 width: { xs: "9.375rem", sm: "18.75rem", md: "auto" },

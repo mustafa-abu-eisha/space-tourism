@@ -34,7 +34,6 @@ export default function Crew() {
       tablet={tabletBg}
       desktop={desktopBg}
       sx={{
-        height: "100vh",
         paddingBlock: {
           xs: "7rem 1.5rem",
           sm: "8.5rem 2.5rem",
@@ -43,7 +42,7 @@ export default function Crew() {
         overflow: "hidden",
       }}
     >
-      <CustomContainer sx={{ height: "100%" }}>
+      <CustomContainer>
         <Stack
           sx={{
             flexDirection: "row",
@@ -92,11 +91,7 @@ export default function Crew() {
           container
           spacing="2rem"
           sx={{
-            height: {
-              xs: "calc(100% - 2.6875rem)",
-              sm: "calc(100% - 3rem)",
-              md: "calc(100% - 3.625rem)",
-            },
+            flexGrow: 1,
             flexDirection: { xs: "column", sm: "row" },
             alignItems: "stretch",
           }}
@@ -214,18 +209,17 @@ export default function Crew() {
               flexDirection: "column",
               justifyContent: "center",
               alignItems: "center",
-              flexGrow: { xs: 1, md: "initial" },
-              height: { md: "100%" },
+              flexGrow: 1,
             }}
           >
             <Box
               component="img"
               src={crewImages[`${crew.image}`]}
-              alt={`${crew.name} Image`}
+              alt=""
               sx={{
                 display: "block",
                 maxWidth: "100%",
-                height: { xs: "21.25rem", sm: "35rem", md: "100%" },
+                maxHeight: { xs: "21.25rem", sm: "35rem", md: "38rem" },
                 marginInline: "auto",
                 marginBlockEnd: { sm: "-5.96875rem", md: 0 },
                 objectFit: "contain",

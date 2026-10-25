@@ -58,7 +58,6 @@ export default function NotFound({ msg, path }) {
               : techDBg
       }
       sx={{
-        height: "100vh",
         paddingBlock: {
           xs: "7rem 1.5rem",
           sm: "8.5rem 2.5rem",
@@ -66,7 +65,7 @@ export default function NotFound({ msg, path }) {
         },
       }}
     >
-      <CustomContainer sx={{ textAlign: "center" }}>
+      <CustomContainer sx={{ justifyContent: "center", textAlign: "center" }}>
         <Typography
           variant="h1"
           sx={{

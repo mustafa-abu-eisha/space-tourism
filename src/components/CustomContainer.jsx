@@ -1,6 +1,9 @@
 import { Container, styled } from "@mui/material";
 
 const CustomContainer = styled(Container)({
+  flexGrow: 1,
+  display: "flex",
+  flexDirection: "column",
   "&&": {
     maxWidth: "69.375rem",
   },

@@ -11,6 +11,9 @@ export default function PageTemplate({
       component="section"
       {...props}
       sx={{
+        minHeight: "100vh",
+        display: "flex",
+        flexDirection: "column",
         width: "100%",
         backgroundImage: {
           xs: `url(${mobile})`,

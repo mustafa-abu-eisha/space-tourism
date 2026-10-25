@@ -25,6 +25,7 @@ const theme = createTheme({
     },
   },
   palette: {
+    background: { default: "#0b0d17" },
     primary: { main: "#fff" },
     secondary: { main: "#d0d6f9" },
     action: {

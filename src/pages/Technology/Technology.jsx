@@ -34,9 +34,6 @@ export default function Technology() {
       tablet={tabletBg}
       desktop={desktopBg}
       sx={{
-        minHeight: "100vh",
-        display: "flex",
-        flexDirection: "column",
         paddingBlock: {
           xs: "7rem 3rem",
           sm: "8.5rem 2.5rem",
@@ -277,7 +274,7 @@ export default function Technology() {
               <Box
                 component="img"
                 src={technologyImages[`${technology.images.desktop}`]}
-                alt={`${technology.name}`}
+                alt=""
                 sx={{
                   width: "100%",
                   height: { xs: "16.1669rem", sm: "22.4169rem", md: "auto" },
