@@ -36,8 +36,8 @@ Users should be able to:
 
 ### Links
 
-- [Solution URL Here](https://github.com/mustafa-abu-eisha/space-tourism-multi-page-website-challenge)
-- [Live Site URL Here](https://space-tourism-multi-page-website.pages.dev/)
+- [GitHub Repository](https://github.com/mustafa-abu-eisha/space-tourism)
+- [Live Demo](https://space-tourism-live.pages.dev/)
 
 ## My process
 
